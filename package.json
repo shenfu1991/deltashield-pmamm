@@ -1,0 +1,33 @@
+{
+  "name": "deltashield-pm-amm",
+  "version": "1.0.0",
+  "description": "DeltaShield: Autonomous Perps-Hedged Prediction Market LP Vault & Terminal built on PREDICT pm-AMM on Solana",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --port 4173",
+    "test": "vitest run",
+    "devnet:demo": "node scripts/devnet-demo.cjs"
+  },
+  "dependencies": {
+    "@anchor-lang/core": "^1.0.1",
+    "@pm-amm/sdk": "latest",
+    "@solana/spl-token": "^0.4.12",
+    "@solana/web3.js": "^1.98.0",
+    "bs58": "^6.0.0",
+    "buffer": "^6.0.3",
+    "lucide-react": "^0.469.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.7",
+    "vitest": "^2.1.8"
+  }
+}

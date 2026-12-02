@@ -1,0 +1,14 @@
+{
+  "network": "solana-devnet",
+  "programId": "GV1FMGHRYBjQLaghE5fnGuYCuCcpdt3GD5xEX3TwN16y",
+  "usdcMint": "3WQ8hCqTNwjrh8WzE2XyoZoUrd1miPcwWfMkmFPUMEWZ",
+  "builderWallet": "7tD43nQkmUcc56oucbjRoKCqge5sRzEUBUt3vkPvFrEs",
+  "slot": 528512839,
+  "existingDevnetMarkets": 2607,
+  "faucetSignature": "3HGJa8LaNjsbVYERzPLR3myRCtUbnTs3YDNrN5Py5z3PASqY3Xtxfn95gKXYJZHty8hFoeRV7dCoNAUFLr9b3HRZ",
+  "marketPubkey": null,
+  "createMarketSignature": null,
+  "swapSignature": null,
+  "postTradePrice": null,
+  "timestamp": "2026-12-02T02:20:07.396Z"
+}
